@@ -1,0 +1,6 @@
+{
+  "name": "ELTECH — Play Learn Engineer",
+  "description": "Présentation officielle de l'application mobile ELTECH par EL-SOLUTIONS : apprenez l'anglais technique et industriel en jouant avec 17 leçons bilingues, 8 mini-jeux, duels en temps réel et montre industrielle 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

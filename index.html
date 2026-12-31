@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELTECH — Play Learn Engineer | Par EL-SOLUTIONS</title>
+    <meta
+      name="description"
+      content="Présentation officielle de l'application mobile ELTECH par EL-SOLUTIONS : apprenez l'anglais technique et industriel en jouant avec 17 leçons bilingues, 8 mini-jeux, duels en temps réel et montre industrielle 3D."
+    />
+    <meta property="og:title" content="ELTECH — Play Learn Engineer" />
+    <meta
+      property="og:description"
+      content="Apprenez l'anglais technique et industriel en jouant : 17 leçons bilingues, 8 mini-jeux éducatifs, duels en temps réel et montre industrielle 3D. 30 minutes d'essai gratuit."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F172A" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#0F172A] text-slate-50 antialiased selection:bg-[#0EA5E9]/30 selection:text-white">
+    <div id="root"></div>
+
+    <!-- Formulaire statique masqué pour la détection automatique par Netlify Forms -->
+    <form
+      name="avis-eltech"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="avis-eltech" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="pseudo" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
